@@ -1,0 +1,268 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background: #222; 
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 10px; 
+}
+
+.logo img {
+    max-width: 150px; 
+    height: auto;    
+    display: block; 
+    margin: 0 auto;  
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center; 
+    background: #333; 
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    display: block;
+}
+
+nav ul li a:hover {
+    background: #555;
+}
+
+main {
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    position: relative;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.hero img {
+    width: 100%; 
+    height: auto;
+    display: block;
+    filter: brightness(60%); 
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a00; 
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #c00;
+}
+
+.destacados {
+    margin-bottom: 30px;
+}
+
+.destacados h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.libros-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px;
+}
+
+.libro-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.libro-card img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.libro-card h3 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.libro-card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.btn-small {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+}
+
+.about-us-short {
+    text-align: center;
+    padding: 30px;
+    background: #eee;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.btn-outline {
+    display: inline-block;
+    border: 1px solid #a00;
+    color: #a00;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+    background: #a00;
+    color: #fff;
+}
+
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+footer address {
+    font-style: normal;
+    margin-bottom: 10px;
+}
+
+footer .social-media a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer .social-media a:hover {
+    text-decoration: underline;
+}
+
+.contacto-info {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f4f4f4;
+    border-radius: 8px;
+}
+
+.contacto-info h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.contacto-info p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.contact-details p {
+    margin-bottom: 8px;
+}
+
+.contact-details a {
+    color: #a00; 
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+.formulario-contacto {
+    max-width: 600px;
+    margin: 0 auto 30px auto; 
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+.formulario-contacto h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block; 
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+.form-group textarea {
+    resize: vertical; 
+}
+
+.formulario-contacto .btn {
+    width: 100%; 
+    padding: 12px;
+    font-size: 1.1rem;
+}
+
